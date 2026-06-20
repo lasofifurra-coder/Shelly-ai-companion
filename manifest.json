@@ -1,0 +1,16 @@
+
+{
+  "name": "Shelly AI",
+  "short_name": "Shelly",
+  "start_url": "shelly_ai.html",
+  "display": "standalone",
+  "background_color": "#202124",
+  "theme_color": "#22c55e",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3069/3069172.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
